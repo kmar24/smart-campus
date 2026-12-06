@@ -1,6 +1,6 @@
 # Smart Campus · Estimation de l’occupation d’une salle
 
-Projet de machine learning d’Ayman Zghal · Faculté des sciences de Sfax.
+Projet de machine learning de kmar kchaou · Faculté des sciences de Sfax.
 
 **Objectif** — prédire si une salle contient 0, 1, 2 ou 3 personnes à partir de 16 variables de capteurs.
 
